@@ -1,0 +1,6 @@
+{
+  "name": "Apex English",
+  "description": "Premium English tuition companion app with barcode/ID scanning for automated attendance check-ins, real-time parent notifications, homework distribution, and parent progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
